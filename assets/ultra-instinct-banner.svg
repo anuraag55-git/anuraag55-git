@@ -1,36 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Anuraag — Ultra Instinct inspired portfolio banner</title>
-<desc id="desc">A dark cosmic blue and violet banner with an original anime warrior silhouette, glowing aura, and Anuraag's data and AI focus.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Anuraag Popuri — portfolio banner</title>
+<desc id="desc">A dark cosmic blue and violet anime-inspired portfolio banner with the name Anuraag Popuri.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".52" stop-color="#10133b"/><stop offset="1" stop-color="#260b4b"/></linearGradient>
-  <radialGradient id="aura"><stop stop-color="#a8c8ff" stop-opacity=".95"/><stop offset=".35" stop-color="#6d5bff" stop-opacity=".55"/><stop offset="1" stop-color="#6d5bff" stop-opacity="0"/></radialGradient>
-  <linearGradient id="type" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e8f0ff"/><stop offset=".5" stop-color="#9bbaff"/><stop offset="1" stop-color="#d8a4ff"/></linearGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4e7dff" stop-opacity="0"/><stop offset=".5" stop-color="#b68cff"/><stop offset="1" stop-color="#4e7dff" stop-opacity="0"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050817"/><stop offset=".52" stop-color="#101638"/><stop offset="1" stop-color="#260b48"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#e5edff"/><stop offset=".38" stop-color="#829bff"/><stop offset=".72" stop-color="#6446cf"/><stop offset="1" stop-color="#34206e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f4f6ff"/><stop offset=".56" stop-color="#a9baff"/><stop offset="1" stop-color="#c78cff"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-<circle cx="900" cy="165" r="235" fill="url(#aura)"/>
-<g fill="#dce7ff" opacity=".8">
- <circle cx="65" cy="54" r="1.8"/><circle cx="180" cy="112" r="1.2"/><circle cx="310" cy="42" r="1.5"/><circle cx="420" cy="250" r="1.3"/><circle cx="520" cy="82" r="1.4"/><circle cx="690" cy="36" r="1.6"/><circle cx="790" cy="275" r="1.5"/><circle cx="1050" cy="58" r="1.6"/><circle cx="1130" cy="220" r="1.4"/><circle cx="990" cy="282" r="1.2"/>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<circle cx="930" cy="150" r="190" fill="#684aff" opacity=".34" filter="url(#blur)"/>
+<circle cx="930" cy="145" r="142" fill="url(#moon)" opacity=".95"/>
+<circle cx="930" cy="145" r="112" fill="none" stroke="#c6d6ff" stroke-opacity=".7" stroke-width="2"/>
+<g fill="#dce5ff" opacity=".85"><circle cx="66" cy="54" r="2"/><circle cx="188" cy="111" r="1.5"/><circle cx="316" cy="45" r="1.8"/><circle cx="450" cy="278" r="1.4"/><circle cx="570" cy="72" r="1.6"/><circle cx="704" cy="34" r="1.5"/><circle cx="1090" cy="52" r="1.8"/><circle cx="1140" cy="240" r="1.4"/><circle cx="790" cy="282" r="1.4"/></g>
+<g opacity=".32" fill="none" stroke="#8c80ff" stroke-width="2"><path d="M0 260 Q170 155 340 260 T680 260 T1020 260 T1360 260"/><path d="M0 285 Q170 180 340 285 T680 285 T1020 285 T1360 285"/></g>
+<path d="M0 296 L120 252 220 286 330 235 440 292 560 246 670 294 790 235 900 288 1020 238 1120 280 1200 248 V340 H0Z" fill="#070b20" opacity=".88"/>
+<!-- original anime-inspired warrior silhouette -->
+<g transform="translate(835 18)" filter="url(#glow)">
+ <path d="M70 250 Q48 212 68 175 L49 143 Q22 117 35 75 Q58 95 77 110 Q70 56 103 7 Q119 49 130 84 Q150 35 178 16 Q182 68 165 106 Q198 84 220 66 Q225 116 190 148 L170 177 Q190 218 170 250Z" fill="#10152f" stroke="#b7c9ff" stroke-width="3"/>
+ <path d="M80 112 Q47 85 42 50 Q77 69 95 93 M107 90 Q105 38 124 3 Q143 47 137 91 M150 97 Q177 63 210 58 Q198 95 166 119" fill="none" stroke="#dbe5ff" stroke-width="8" stroke-linecap="round"/>
+ <path d="M82 150 Q124 125 163 150 L191 214 174 275 H69 L54 214Z" fill="#111832" stroke="#8faeff" stroke-width="3"/>
+ <path d="M62 174 L17 215 38 246 86 211 M178 174 L226 214 203 246 155 211" fill="#161d3c" stroke="#9bb8ff" stroke-width="3"/>
+ <path d="M97 154 L125 173 151 153" fill="none" stroke="#dce7ff" stroke-width="3"/>
 </g>
-<g opacity=".3" fill="none" stroke="#9b8cff"><path d="M0 250 Q170 160 340 250 T680 250 T1020 250 T1360 250"/><path d="M0 270 Q170 180 340 270 T680 270 T1020 270 T1360 270"/></g>
-<path d="M0 285 L100 245 170 268 250 225 340 280 440 235 530 278 620 226 710 278 800 232 900 276 1000 226 1100 270 1200 230 V320 H0Z" fill="#080b20" opacity=".8"/>
-<g transform="translate(835 20)" filter="url(#glow)">
- <path d="M95 250 C70 212 60 177 74 144 C40 130 28 94 46 54 C65 83 81 80 92 25 C111 59 125 55 146 10 C155 61 178 72 196 44 C203 90 185 120 158 143 C177 174 168 216 148 250Z" fill="#10152d" stroke="#a9c4ff" stroke-width="3"/>
- <path d="M84 116 Q40 94 36 53 Q72 69 94 91 M105 88 Q104 36 126 0 Q142 44 135 87 M145 92 Q172 56 204 54 Q193 93 158 119" fill="none" stroke="#d5e2ff" stroke-width="7" stroke-linecap="round"/>
- <path d="M91 140 Q118 119 153 141 L180 196 165 263 H75 L63 195Z" fill="#11152a" stroke="#8faeff" stroke-width="2"/>
- <path d="M70 170 L25 213 45 242 91 206 M168 170 L216 210 197 240 151 207" fill="#151b38" stroke="#8faeff" stroke-width="3"/>
- <path d="M93 153 L128 171 155 151" fill="none" stroke="#c6d6ff" stroke-width="3"/>
-</g>
-<g fill="none" stroke="#8d78ff" stroke-width="2" opacity=".9" filter="url(#glow)">
- <path d="M820 22 Q760 100 820 160 Q760 220 820 295"/><path d="M1080 12 Q1140 90 1080 160 Q1140 230 1080 305"/>
-</g>
-<text x="72" y="88" fill="#b7a5ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">身勝手の極意  /  ULTRA INSTINCT</text>
-<text x="68" y="170" fill="url(#type)" font-family="Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="4">ANURAAG</text>
-<rect x="72" y="191" width="530" height="3" rx="2" fill="url(#line)"/>
-<text x="74" y="230" fill="#e4eaff" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">DATA  •  AI  •  ANALYTICS  •  SOFTWARE</text>
-<text x="74" y="270" fill="#aeb9dc" font-family="Arial,sans-serif" font-size="16" letter-spacing="1.5">LIVE. LEARN. EXPLORE.</text>
-<g transform="translate(670 252)">
- <circle cx="0" cy="0" r="15" fill="#f28b32" stroke="#ffd18a" stroke-width="2"/><path d="M-5 -3 L-2 -8 1 -3 7 -3 2 1 4 7 -1 4 -6 7 -4 1Z" fill="#fff1ba"/>
-</g>
+<g fill="none" stroke="#9b7cff" stroke-width="3" opacity=".85" filter="url(#glow)"><path d="M800 20 Q740 100 800 170 Q742 246 802 322"/><path d="M1080 15 Q1145 95 1080 170 Q1142 245 1080 325"/></g>
+<text x="76" y="145" fill="url(#name)" font-family="Arial,sans-serif" font-size="70" font-weight="800" letter-spacing="3">ANURAAG POPURI</text>
+<rect x="80" y="172" width="560" height="3" rx="2" fill="#8e78ff" opacity=".85"/>
+<text x="82" y="220" fill="#e6ebff" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">BUILD  ·  ANALYSE  ·  INNOVATE</text>
+<text x="82" y="263" fill="#aebbe0" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">DATA  •  AI  •  ANALYTICS  •  SOFTWARE</text>
 </svg>
