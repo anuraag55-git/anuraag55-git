@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/profile-banner.svg" alt="Anuraag Popuri — portfolio banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/profile-banner.svg" alt="Anuraag Popuri" width="100%"/>
 
 ### Aspiring Data Analyst | CSE-DS @ GITAM University
 
-Exploring the realms of Data, AI and Technology — one project at a time.
-
-[![GitHub](https://img.shields.io/badge/GitHub-anuraag55--git-111827?style=for-the-badge&logo=github)](https://github.com/anuraag55-git)
+Exploring Data, AI and Technology — one project at a time.
 
 </div>
 
@@ -14,25 +12,25 @@ Exploring the realms of Data, AI and Technology — one project at a time.
 
 <table>
 <tr>
-<td width="29%" valign="top">
+<td width="34%" valign="top" align="center">
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/goku-side-panel.svg" alt="Anime warrior side artwork" width="100%"/>
+
+</td>
+<td width="66%" valign="top">
 
 ## 🧭 About Me
 
 Final-year **Computer Science (Data Science)** student at **GITAM University, Visakhapatnam**.
 
-Curious about data, analytical thinking and building useful AI-powered applications.
+Interested in **Data Analytics, Data Science, Machine Learning, Agentic AI and Software Engineering**.
 
 - 📍 Visakhapatnam, India
 - 🎓 B.Tech — CSE (Data Science)
-- 🎯 Focus: Data Analytics & Data Science
+- 🎯 Current goal: Data Analytics & Data Science
 - 🌱 Always learning and building
 
-</td>
-<td width="71%" valign="top">
-
 ## ⚡ Power Levels
-
-<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -48,11 +46,19 @@ Curious about data, analytical thinking and building useful AI-powered applicati
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-</div>
-
 </td>
 </tr>
 </table>
+
+## 🔥 Training Arc
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/energy-blast-grid.svg" alt="Anime energy blast across a decorative grid" width="100%"/>
+
+<sub>A custom anime-inspired visual. GitHub's real contribution graph below remains the source of contribution activity.</sub>
+
+</div>
 
 ## 🚀 Featured Projects
 
@@ -143,8 +149,6 @@ Strengthening analytical foundations and building projects that solve practical 
 
 ### Keep Going.
 
-*“The journey of a thousand miles begins with a single step.”*
-
-— Lao Tzu
+*Build. Analyse. Innovate.*
 
 </div>
