@@ -1,17 +1,12 @@
-<!--
-  Profile README for anuraag55-git
-  Keep this page recruiter-friendly; the Dragon Ball theme is a visual signature.
--->
-
 <div align="center">
 
-# P. Anuraag
+<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/ultra-instinct-banner.svg" alt="Anuraag — Ultra Instinct inspired banner" width="100%"/>
 
-### Computer Science & Data Science Undergraduate
+### Computer Science (Data Science) Undergraduate · GITAM University
 
-**Building with data, AI and software — one iteration at a time.**
+**Building practical solutions at the intersection of Data, AI and Software.**
 
-*Inspired by the focus and discipline of Ultra Instinct.*
+[![GitHub](https://img.shields.io/badge/GitHub-anuraag55--git-181717?style=for-the-badge&logo=github)](https://github.com/anuraag55-git)
 
 </div>
 
@@ -19,53 +14,111 @@
 
 ## About Me
 
-- Final-year **Computer Science (Data Science)** student at **GITAM University, Visakhapatnam**.
-- Interested in **Data Analytics, Data Science, Machine Learning, Agentic AI and Software Engineering**.
-- Enjoy turning ideas into practical projects, from analytics dashboards to AI-powered applications.
-- Currently strengthening my problem-solving, Python, SQL and analytical skills.
+Hey! I'm **Anuraag**, a final-year Computer Science (Data Science) student at **GITAM University, Visakhapatnam**.
 
-## Technical Interests & Tools
+I'm interested in **Data Analytics, Data Science, Machine Learning, Agentic AI and Software Engineering**. I enjoy exploring new technologies and turning ideas into working projects — from analytics dashboards to AI-powered applications.
+
+> **Live. Learn. Explore.** Stay curious, appreciate the little things, and keep improving.
+
+## Tech Stack
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=for-the-badge)
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-5B6DCD?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ## Featured Projects
 
-| Project | What it explores |
-|---|---|
-| [AeroMind — Multi-Agent System](https://github.com/anuraag55-git/aeromind-multi-agent) | Multi-agent AI application and coordinated agent workflows. |
-| [AEGIS — Drone Security Agent](https://github.com/anuraag55-git/Drone-Security-Agent) | AI-focused drone security project. |
-| [Jarvis AI Assistant](https://github.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant) | A personal AI assistant project. |
-| [Marketing Campaign Analytics Dashboard](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi) | Power BI dashboard for campaign performance analysis and business insights. |
-| [NeuroBeats](https://github.com/anuraag55-git/neuro-beats) | LSTM-based music generation project. |
-| [House Price Prediction](https://github.com/anuraag55-git/house-price-ml) | Machine learning project for house price prediction. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## GitHub Activity
+### [AeroMind — Multi-Agent AI](https://github.com/anuraag55-git/aeromind-multi-agent)
+
+An agentic AI project exploring multi-agent coordination and intelligent workflows.
+
+**Python · Agentic AI · RAG**
+
+</td>
+<td width="50%" valign="top">
+
+### [AEGIS — Drone Security Agent](https://github.com/anuraag55-git/Drone-Security-Agent)
+
+A drone security project focused on AI-assisted monitoring and threat detection.
+
+**AI · Python · Security**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Jarvis — AI Assistant](https://github.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant)
+
+A personal assistant project exploring voice interaction and task automation.
+
+**Python · Voice · Automation**
+
+</td>
+<td width="50%" valign="top">
+
+### [Marketing Campaign Analytics](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi)
+
+A Power BI dashboard for exploring campaign performance and business metrics.
+
+**Power BI · DAX · Data Analytics**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [NeuroBeats](https://github.com/anuraag55-git/neuro-beats)
+
+An LSTM-based music generation project.
+
+**Python · TensorFlow · LSTM**
+
+</td>
+<td width="50%" valign="top">
+
+### [House Price Prediction](https://github.com/anuraag55-git/house-price-ml)
+
+A machine learning project for predicting house prices.
+
+**Python · Machine Learning · Streamlit**
+
+</td>
+</tr>
+</table>
+
+## Most Used Languages
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anuraag55-git&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraag55-git&layout=compact&hide_border=true&theme=tokyonight)
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraag55-git&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)](https://github.com/anuraag55-git?tab=repositories)
 
 </div>
-
-## Connect
-
-- **GitHub:** [@anuraag55-git](https://github.com/anuraag55-git)
 
 ---
 
 <div align="center">
 
-*Stay curious. Keep building. Go beyond your limits.*
+**Keep learning · Keep building · Keep exploring** ✨
+
+*Inspired by the calm focus of Ultra Instinct — and the determination to improve every day.*
 
 </div>
