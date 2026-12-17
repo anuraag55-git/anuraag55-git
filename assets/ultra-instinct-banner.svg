@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Anuraag — Ultra Instinct inspired portfolio banner</title>
+<desc id="desc">A dark cosmic blue and violet banner with an original anime warrior silhouette, glowing aura, and Anuraag's data and AI focus.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".52" stop-color="#10133b"/><stop offset="1" stop-color="#260b4b"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#a8c8ff" stop-opacity=".95"/><stop offset=".35" stop-color="#6d5bff" stop-opacity=".55"/><stop offset="1" stop-color="#6d5bff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="type" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e8f0ff"/><stop offset=".5" stop-color="#9bbaff"/><stop offset="1" stop-color="#d8a4ff"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4e7dff" stop-opacity="0"/><stop offset=".5" stop-color="#b68cff"/><stop offset="1" stop-color="#4e7dff" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+<circle cx="900" cy="165" r="235" fill="url(#aura)"/>
+<g fill="#dce7ff" opacity=".8">
+ <circle cx="65" cy="54" r="1.8"/><circle cx="180" cy="112" r="1.2"/><circle cx="310" cy="42" r="1.5"/><circle cx="420" cy="250" r="1.3"/><circle cx="520" cy="82" r="1.4"/><circle cx="690" cy="36" r="1.6"/><circle cx="790" cy="275" r="1.5"/><circle cx="1050" cy="58" r="1.6"/><circle cx="1130" cy="220" r="1.4"/><circle cx="990" cy="282" r="1.2"/>
+</g>
+<g opacity=".3" fill="none" stroke="#9b8cff"><path d="M0 250 Q170 160 340 250 T680 250 T1020 250 T1360 250"/><path d="M0 270 Q170 180 340 270 T680 270 T1020 270 T1360 270"/></g>
+<path d="M0 285 L100 245 170 268 250 225 340 280 440 235 530 278 620 226 710 278 800 232 900 276 1000 226 1100 270 1200 230 V320 H0Z" fill="#080b20" opacity=".8"/>
+<g transform="translate(835 20)" filter="url(#glow)">
+ <path d="M95 250 C70 212 60 177 74 144 C40 130 28 94 46 54 C65 83 81 80 92 25 C111 59 125 55 146 10 C155 61 178 72 196 44 C203 90 185 120 158 143 C177 174 168 216 148 250Z" fill="#10152d" stroke="#a9c4ff" stroke-width="3"/>
+ <path d="M84 116 Q40 94 36 53 Q72 69 94 91 M105 88 Q104 36 126 0 Q142 44 135 87 M145 92 Q172 56 204 54 Q193 93 158 119" fill="none" stroke="#d5e2ff" stroke-width="7" stroke-linecap="round"/>
+ <path d="M91 140 Q118 119 153 141 L180 196 165 263 H75 L63 195Z" fill="#11152a" stroke="#8faeff" stroke-width="2"/>
+ <path d="M70 170 L25 213 45 242 91 206 M168 170 L216 210 197 240 151 207" fill="#151b38" stroke="#8faeff" stroke-width="3"/>
+ <path d="M93 153 L128 171 155 151" fill="none" stroke="#c6d6ff" stroke-width="3"/>
+</g>
+<g fill="none" stroke="#8d78ff" stroke-width="2" opacity=".9" filter="url(#glow)">
+ <path d="M820 22 Q760 100 820 160 Q760 220 820 295"/><path d="M1080 12 Q1140 90 1080 160 Q1140 230 1080 305"/>
+</g>
+<text x="72" y="88" fill="#b7a5ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">身勝手の極意  /  ULTRA INSTINCT</text>
+<text x="68" y="170" fill="url(#type)" font-family="Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="4">ANURAAG</text>
+<rect x="72" y="191" width="530" height="3" rx="2" fill="url(#line)"/>
+<text x="74" y="230" fill="#e4eaff" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">DATA  •  AI  •  ANALYTICS  •  SOFTWARE</text>
+<text x="74" y="270" fill="#aeb9dc" font-family="Arial,sans-serif" font-size="16" letter-spacing="1.5">LIVE. LEARN. EXPLORE.</text>
+<g transform="translate(670 252)">
+ <circle cx="0" cy="0" r="15" fill="#f28b32" stroke="#ffd18a" stroke-width="2"/><path d="M-5 -3 L-2 -8 1 -3 7 -3 2 1 4 7 -1 4 -6 7 -4 1Z" fill="#fff1ba"/>
+</g>
+</svg>
