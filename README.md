@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/ultra-instinct-banner.svg" alt="Anuraag Popuri — portfolio banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/anuraag55-git/anuraag55-git/main/assets/profile-banner.svg" alt="Anuraag Popuri — portfolio banner" width="100%"/>
 
 ### Aspiring Data Analyst | CSE-DS @ GITAM University
 
