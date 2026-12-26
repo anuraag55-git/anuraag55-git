@@ -2,21 +2,119 @@
 
 ![Popuri Anuraag — cinematic developer portfolio](assets/hero-banner.svg)
 
-**Building thoughtful AI systems, data products, and useful software.**
+**Computer Science & Data Science · AI Engineering · Software Development**
 
-**AI Engineering · Agentic Systems · Data Science · Software Development**
+[![GitHub](https://img.shields.io/badge/GitHub-anuraag55--git-181717?style=for-the-badge&logo=github)](https://github.com/anuraag55-git)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 
 </div>
 
 ## About
 
-I'm **Popuri Anuraag**, a computer science and data science student interested in building useful AI systems, developer tools, and data products. My work spans multi-agent orchestration, desktop automation, machine learning, computer vision, and business analytics.
+I'm **Popuri Anuraag**, a final-year Computer Science and Data Science student interested in building practical AI systems, agentic workflows, machine-learning applications and data products.
 
-I value practical engineering, clear architecture, reproducible setup instructions, and honest explanations of what a system does today—including its limitations.
+I enjoy taking a problem from exploration to implementation: understanding the requirements, designing the workflow, building the system, testing its behaviour and documenting its limitations clearly.
+
+**Current interests:** Agentic AI · Retrieval-Augmented Generation · Applied Machine Learning · Data Analytics · Developer Tools
+
+## Selected work
+
+The six projects below are presented with equal emphasis. Each card links to its source repository or, for the private AEGIS project, its public demonstration.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/Drone-Security-Agent"><img src="assets/project-aegis.svg" alt="AEGIS project card" width="100%"></a>
+
+### AEGIS — Intelligent Surveillance
+
+Evidence-grounded security investigation using recorded video, timestamped observations, deterministic alert rules and a scoped analyst interface.
+
+**Python · FastAPI · OpenCV · SQLite · Next.js**
+
+[Live application](https://aegis-frontend-8m17.onrender.com) · [Engineering report](https://drive.google.com/file/d/10xNgQXmkIn7MmPD63c0U0bFyZMvFhIWs/view?usp=drive_link)
+
+<sub>Private source repository · Telemetry is simulated; no live aircraft is connected.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/aeromind-multi-agent"><img src="https://raw.githubusercontent.com/anuraag55-git/aeromind-multi-agent/main/assets/project-banner.svg" alt="AeroMind project banner" width="100%"></a>
+
+### AeroMind — Multi-Agent Inspection
+
+A LangGraph workflow coordinating specialist agents for knowledge retrieval, mock image analysis, simulated mission operations and safety validation.
+
+**Python · LangGraph · LangChain · Chroma · Gradio**
+
+[Source code](https://github.com/anuraag55-git/aeromind-multi-agent) · [Demo recordings](https://github.com/anuraag55-git/aeromind-multi-agent/tree/main/media)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant"><img src="https://raw.githubusercontent.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant/main/assets/project-banner.svg" alt="JARVIS project banner" width="100%"></a>
+
+### JARVIS — Desktop AI Assistant
+
+A Windows desktop assistant combining voice interaction, screen context, LLM-backed command handling and bounded computer-control workflows.
+
+**Python · PySide6 · Groq · OCR · Windows**
+
+[Source code](https://github.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/house-price-ml"><img src="https://raw.githubusercontent.com/anuraag55-git/house-price-ml/main/assets/project-banner.svg" alt="HouseAI project banner" width="100%"></a>
+
+### HouseAI — Explainable Price Prediction
+
+A machine-learning application using property data, XGBoost regression and SHAP explanations to explore house-price predictions.
+
+**Python · Pandas · scikit-learn · XGBoost · Streamlit · SHAP**
+
+[Source code](https://github.com/anuraag55-git/house-price-ml)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/marketing-campaign-performance-powerbi"><img src="https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/assets/project-banner.svg" alt="Marketing analytics project banner" width="100%"></a>
+
+### Marketing Campaign Analytics
+
+An interactive Power BI report exploring campaign spend, revenue, ROI, engagement, conversion funnels, audience segments and regional performance.
+
+**Power BI · Power Query · DAX**
+
+[Source report and screenshots](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anuraag55-git/neuro-beats"><img src="https://raw.githubusercontent.com/anuraag55-git/neuro-beats/main/assets/project-banner.svg" alt="NeuroBeats project banner" width="100%"></a>
+
+### NeuroBeats — MIDI Generation
+
+A Flask prototype that generates downloadable MIDI output from a local note sequence using Music21. The current route does not yet run an LSTM inference pipeline.
+
+**Python · Flask · Music21 · NumPy**
+
+[Source code](https://github.com/anuraag55-git/neuro-beats)
+
+</td>
+</tr>
+</table>
 
 ## Technology
 
-| Area | Tools used across my projects |
+| Area | Tools |
 |---|---|
 | Languages | Python, SQL |
 | AI / ML | LangGraph, LangChain, Groq, Gemini, XGBoost, scikit-learn, SHAP |
@@ -26,94 +124,26 @@ I value practical engineering, clear architecture, reproducible setup instructio
 | Analytics | Power BI, Power Query, DAX |
 | Other | OpenCV, Music21, Git |
 
-## Projects
+## How I build
 
-Each project is presented on equal footing. The diagrams below are explanatory illustrations; screenshots are linked only where genuine repository images are available.
+- **Understand first:** clarify the problem, data and constraints before choosing a solution.
+- **Build in layers:** separate interfaces, application logic, data access and model workflows.
+- **Verify behaviour:** use tests and observable outputs instead of relying on claims.
+- **Document honestly:** distinguish implemented features, simulations, external dependencies and future work.
 
-### AEGIS — AI-Enabled Guardian for Intelligent Surveillance
-
-**Evidence-grounded drone security intelligence**
-
-AEGIS processes recorded video into timestamped visual observations, combines those observations with a separate simulated telemetry stream, evaluates deterministic safety rules, and provides an analyst interface for reviewing evidence.
-
-- **Stack:** Python, FastAPI, OpenCV, SQLite, Next.js
-- **Engineering focus:** Video ingestion, frame sampling, evidence persistence, rule-based alerts, scoped analyst retrieval.
-- **Important boundary:** Telemetry is simulated; no live aircraft is connected. Vision processing depends on configured external providers.
-- **Access:** Private repository; public demo and engineering walkthrough are linked in the project documentation.
-
-[Public application](https://aegis-frontend-8m17.onrender.com) · [Engineering report](https://drive.google.com/file/d/10xNgQXmkIn7MmPD63c0U0bFyZMvFhIWs/view?usp=drive_link) · [Demo walkthrough](https://drive.google.com/file/d/14kNoEfRsPoDtU4oZpxxemJk1mMwyCkeF/view?usp=drive_link)
-
-### AeroMind — Multi-Agent Inspection Intelligence
-
-![AeroMind project illustration](assets/project-aeromind.svg)
-
-A LangGraph workflow routes inspection requests to specialist agents for knowledge retrieval, mock image analysis, simulated mission operations, and safety validation. A local RAG pipeline indexes inspection and safety documents.
-
-- **Stack:** Python, LangGraph, LangChain, Chroma, Gradio
-- **Engineering focus:** Agent routing, retrieval-augmented generation, tool boundaries, state and safety checks.
-- **Simulation boundary:** Drone state, missions, waypoints, and operations are simulated; the local vision agent is a mock.
-
-[Source code](https://github.com/anuraag55-git/aeromind-multi-agent) · [Demo media](https://github.com/anuraag55-git/aeromind-multi-agent/tree/main/media)
-
-### JARVIS — Personal AI Desktop Assistant
-
-![JARVIS project illustration](assets/project-jarvis.svg)
-
-A Windows desktop assistant combining voice interaction, a PySide6 interface, LLM-backed command handling, screen context, and computer-control workflows.
-
-- **Stack:** Python, PySide6, Groq, OCR / screen intelligence, Windows integrations
-- **Engineering focus:** Observe → reason → act → verify workflows, bounded execution, contextual commands, and safety checks.
-
-[Source code](https://github.com/anuraag55-git/Repository-name-Jarvis-AI-Assistant)
-
-### HouseAI — Explainable House Price Prediction
-
-![HouseAI project illustration](assets/project-houseai.svg)
-
-A machine-learning application that trains an XGBoost regression model on property data and serves predictions through Streamlit, with SHAP explanations to help interpret individual predictions.
-
-- **Stack:** Python, Pandas, scikit-learn, XGBoost, Streamlit, SHAP
-- **Engineering focus:** Data preparation, categorical encoding, model training, inference, and explainability.
-
-[Source code](https://github.com/anuraag55-git/house-price-ml)
-
-### Marketing Campaign Performance Analytics
-
-![Marketing analytics project illustration](assets/project-marketing.svg)
-
-A Power BI report for exploring campaign spend, revenue, ROI, click-through rate, conversion performance, platforms, audience segments, and regional outcomes.
-
-- **Stack:** Power BI, Power Query, DAX
-- **Engineering focus:** Data transformation, KPI definitions, interactive filtering, and business-facing visual analytics.
-
-**Genuine report screenshots**
-
-| Campaign overview | Platform and funnel |
-|---|---|
-| ![Campaign overview dashboard](https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/Campaign-Overview.png.png) | ![Platform and funnel dashboard](https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/Platform-Funnel.png.png) |
-
-[Source report and PBIX](https://github.com/anuraag55-git/marketing-campaign-performance-powerbi)
-
-### NeuroBeats — MIDI Generation Prototype
-
-![NeuroBeats project illustration](assets/project-neurobeats.svg)
-
-A Flask application that creates downloadable MIDI output using Music21 and locally available note data. The repository includes model-weight files, but the current Flask route should be understood according to the implementation documented in its README—not assumed to be an active LSTM inference pipeline.
-
-- **Stack:** Python, Flask, Music21, NumPy
-- **Engineering focus:** Browser workflow, note preparation, MIDI stream generation, and downloadable output.
-
-[Source code](https://github.com/anuraag55-git/neuro-beats)
-
-## GitHub
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraag55-git&show_icons=true&bg_color=080808&title_color=D6AD60&text_color=F1F1F1&icon_color=B82032&hide_border=true)](https://github.com/anuraag55-git?tab=repositories)
-
-[View all repositories](https://github.com/anuraag55-git?tab=repositories) · [View contribution activity](https://github.com/anuraag55-git?tab=overview)
+## GitHub activity
 
 <div align="center">
 
-![Crimson and gold ring divider](assets/ring-divider.svg)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraag55-git&layout=compact&hide_border=true&bg_color=080808&title_color=D6AD60&text_color=F1F1F1)](https://github.com/anuraag55-git?tab=repositories)
+
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=anuraag55-git&bg_color=080808&color=D6AD60&line=B82032&point=F1F1F1&area=true&hide_border=true)](https://github.com/anuraag55-git)
+
+</div>
+
+<div align="center">
+
+![Crimson and gold divider](assets/ring-divider.svg)
 
 **Build with purpose. Document with honesty.**
 
