@@ -1,0 +1,9 @@
+{
+  "source": "POST /generate from the current Flask route",
+  "verified_on": "2026-12-26",
+  "note_count": 100,
+  "format": "MIDI",
+  "bytes": 964,
+  "sha256": "ca9abf6df7e2dff3671efe4fef626fdc34cfe39646ba3b83c39779f230ebdc61",
+  "note": "Generated from local note data; the current route does not run LSTM inference."
+}
