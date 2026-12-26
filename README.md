@@ -46,6 +46,8 @@ I am interested in the complete engineering path: understand the problem, implem
 
 Six projects, presented with equal weight. **Decorative banners are original artwork, not application screenshots.** Real captures are labelled separately below.
 
+The five accessible project READMEs and their evidence are also collected in the [project README review bundle](docs/project-readmes/README.md).
+
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
@@ -99,7 +101,7 @@ Six projects, presented with equal weight. **Decorative banners are original art
 
 ## ~/ verified-evidence
 
-These are genuine captures or repository outputs—not AI-generated application mockups.
+These are genuine application captures or report exports—not AI-generated application mockups.
 
 <table width="100%">
 <tr>
@@ -130,14 +132,18 @@ These are genuine captures or repository outputs—not AI-generated application 
   <a href="assets/evidence-marketing-audience.jpg"><img src="assets/evidence-marketing-audience.jpg" alt="Actual Power BI audience and regional dashboard" width="100%"></a>
 </td>
 <td valign="top">
-  <h3>JARVIS · committed orb asset</h3>
-  <img src="assets/evidence-jarvis-orb.jpg" alt="Committed JARVIS orb artwork, not a runtime screenshot" width="100%">
-  <p><sub>Optimized copy of artwork already committed to the repository; not a capture of the running Windows application.</sub></p>
+  <h3>AeroMind · media audit</h3>
+  <p>The committed GIFs were inspected and visibly show a generic smart-home product chat rather than a drone mission. They are <strong>not</strong> used as evidence of AeroMind's inspection architecture. See the <a href="https://github.com/anuraag55-git/aeromind-multi-agent">source and test results</a>.</p>
 </td>
 </tr>
 </table>
 
-> **AeroMind media audit:** the committed GIFs were inspected and visibly show a generic smart-home product chat rather than a drone mission. They are therefore **not** used as evidence of AeroMind's inspection architecture. The [source and test results](https://github.com/anuraag55-git/aeromind-multi-agent) are the reliable evidence.
+## ~/ repository-media-audit
+
+<p align="center">
+  <img src="assets/evidence-jarvis-orb.jpg" alt="Committed JARVIS orb artwork, not a runtime screenshot" width="100%">
+</p>
+<p><sub>JARVIS's committed orb logo is an optimized copy of existing repository artwork. It is not a capture of the running Windows application and is not presented as runtime evidence.</sub></p>
 
 ## ~/ engineering-dashboard
 
@@ -145,7 +151,7 @@ These are genuine captures or repository outputs—not AI-generated application 
   <a href="https://github.com/anuraag55-git?tab=activity"><img src="assets/activity-dashboard.png" alt="Isometric GitHub contribution dashboard generated from actual GitHub calendar data" width="100%"></a>
 </p>
 
-The dashboard is a **dated static snapshot** generated from GitHub's own contribution calendar and repository APIs. It is not a fabricated live metric. The rolling-year contribution total and the all-time public-branch commit count have different scopes, as noted in the image.
+The dashboard is a **dated static snapshot** generated from GitHub's own contribution calendar and repository APIs. It was captured before this redesign PR, so its counts describe that audit instant and may differ after merging. It is not a fabricated live metric. The rolling-year contribution total and the all-time public-branch commit count have different scopes, as noted in the image.
 
 - [View the raw snapshot data](data/contribution-snapshot.json)
 - [Open live GitHub activity](https://github.com/anuraag55-git?tab=activity)
