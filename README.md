@@ -112,6 +112,87 @@ A Flask prototype that generates downloadable MIDI output from a local note sequ
 </tr>
 </table>
 
+
+## Project showcase · Real outputs
+
+The panels below use committed project assets and recordings rather than invented application screenshots.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Marketing campaign dashboard
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/Campaign-Overview.png.png" alt="Marketing campaign overview dashboard" width="100%">
+
+<sub>Actual Power BI campaign overview from the project repository.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### Platform conversion funnel
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/Platform-Funnel.png.png" alt="Platform funnel dashboard" width="100%">
+
+<sub>Actual platform and conversion analysis view.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Audience and regional analysis
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/marketing-campaign-performance-powerbi/main/Audience-Region.png.png" alt="Audience and region dashboard" width="100%">
+
+<sub>Actual audience and regional breakdown.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### AeroMind · CLI demonstration
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/aeromind-multi-agent/main/media/demo-cli.gif" alt="AeroMind CLI demo recording" width="100%">
+
+<sub>Recorded CLI workflow from the AeroMind repository.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AeroMind · Agent interaction
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/aeromind-multi-agent/main/media/demo-chatbot.gif" alt="AeroMind chatbot demo recording" width="100%">
+
+<sub>Recorded multi-agent interaction from the project.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### AEGIS · Evidence preview
+
+<img src="https://raw.githubusercontent.com/anuraag55-git/Drone-Security-Agent/main/frontend/public/evidence-aerial.png" alt="AEGIS aerial evidence preview" width="100%">
+
+<sub>Committed aerial evidence image; not a live drone feed.</sub>
+
+</td>
+</tr>
+</table>
+
+## Engineering dashboard
+
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraag55-git&show_icons=true&hide_border=true&bg_color=080808&title_color=D6AD60&text_color=F1F1F1&icon_color=B82032)](https://github.com/anuraag55-git)
+
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraag55-git&layout=compact&hide_border=true&bg_color=080808&title_color=D6AD60&text_color=F1F1F1)](https://github.com/anuraag55-git?tab=repositories)
+
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=anuraag55-git&bg_color=080808&color=D6AD60&line=B82032&point=F1F1F1&area=true&hide_border=true)](https://github.com/anuraag55-git)
+
+</div>
+
+
 ## Technology
 
 | Area | Tools |
