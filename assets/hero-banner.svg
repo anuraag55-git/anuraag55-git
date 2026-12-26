@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+  <title id="title">Popuri Anuraag — developer portfolio</title>
+  <desc id="desc">Original dark crimson and metallic gold banner with abstract concentric rings.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080808"/>
+      <stop offset="0.58" stop-color="#151515"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#701522"/>
+      <stop offset="0.52" stop-color="#B82032"/>
+      <stop offset="1" stop-color="#701522"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f6c32"/>
+      <stop offset="0.5" stop-color="#D6AD60"/>
+      <stop offset="1" stop-color="#8f6c32"/>
+    </linearGradient>
+    <radialGradient id="atmosphere" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#B82032" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#B82032" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="460" rx="28" fill="url(#background)"/>
+  <rect x="1" y="1" width="1398" height="458" rx="27" fill="none" stroke="#701522" stroke-width="2"/>
+  <ellipse cx="1110" cy="230" rx="330" ry="250" fill="url(#atmosphere)"/>
+  <path d="M0 352 C250 260 420 430 690 330 S1110 190 1400 280 L1400 460 L0 460 Z" fill="#B82032" opacity="0.055"/>
+  <g fill="none" stroke-linecap="round">
+    <circle cx="1110" cy="230" r="154" stroke="#701522" stroke-width="2" opacity="0.65"/>
+    <circle cx="1110" cy="230" r="119" stroke="url(#crimson)" stroke-width="8" opacity="0.9"/>
+    <circle cx="1110" cy="230" r="82" stroke="url(#gold)" stroke-width="3" opacity="0.9"/>
+    <path d="M1110 42 A188 188 0 0 1 1288 145" stroke="#D6AD60" stroke-width="3" opacity="0.75"/>
+    <path d="M932 315 A188 188 0 0 1 922 142" stroke="#B82032" stroke-width="5" opacity="0.8"/>
+    <path d="M1010 230 A100 100 0 0 1 1110 130" stroke="#F1F1F1" stroke-width="2" opacity="0.35"/>
+  </g>
+  <circle cx="1110" cy="42" r="7" fill="#D6AD60"/>
+  <circle cx="932" cy="315" r="6" fill="#B82032"/>
+  <circle cx="1210" cy="230" r="5" fill="#F1F1F1" opacity="0.8"/>
+  <path d="M80 112 H610" stroke="url(#gold)" stroke-width="2"/>
+  <text x="80" y="94" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">DEVELOPER PORTFOLIO</text>
+  <text x="76" y="218" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="1">POPURI ANURAAG</text>
+  <text x="80" y="274" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3">AI · AGENTS · DATA · SOFTWARE</text>
+  <text x="80" y="330" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="23" opacity="0.88">Building thoughtful AI systems, data products, and useful software.</text>
+  <path d="M80 366 H610" stroke="#B82032" stroke-width="4"/>
+  <text x="80" y="404" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2" opacity="0.65">PYTHON / LANGGRAPH / MACHINE LEARNING / ANALYTICS</text>
+</svg>

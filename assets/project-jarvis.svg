@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">JARVIS project card</title>
+  <desc id="desc">Abstract voice and desktop intelligence illustration; not a product screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151515"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f6c32"/><stop offset="0.5" stop-color="#D6AD60"/><stop offset="1" stop-color="#8f6c32"/></linearGradient>
+  </defs>
+  <rect width="720" height="300" rx="22" fill="url(#bg)" stroke="#701522" stroke-width="2"/>
+  <g fill="none" stroke="#B82032" stroke-linecap="round" opacity="0.65">
+    <path d="M492 92 Q532 145 492 198" stroke-width="4"/>
+    <path d="M520 70 Q580 145 520 220" stroke-width="3"/>
+    <path d="M548 48 Q628 145 548 242" stroke-width="2"/>
+  </g>
+  <circle cx="464" cy="145" r="62" fill="#701522" opacity="0.32"/>
+  <circle cx="464" cy="145" r="62" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="464" cy="145" r="38" fill="none" stroke="#B82032" stroke-width="7"/>
+  <circle cx="464" cy="145" r="10" fill="#D6AD60"/>
+  <text x="42" y="70" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">VOICE / DESKTOP / TASKS</text>
+  <text x="40" y="112" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">JARVIS</text>
+  <text x="42" y="153" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="20">Context-aware desktop assistance</text>
+  <text x="42" y="202" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">PYSIDE6 · GROQ · WHISPER</text>
+  <text x="42" y="254" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="14" opacity="0.62">Observe · reason · act · verify</text>
+</svg>
