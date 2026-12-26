@@ -193,17 +193,35 @@ The panels below use committed project assets and recordings rather than invente
 </div>
 
 
-## Technology
+## Technology & skills
 
-| Area | Tools |
+The stack below is based on technologies present in the six project repositories—not a general wishlist.
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111)
+
+</div>
+
+| Skill area | Verified technologies |
 |---|---|
-| Languages | Python, SQL |
-| AI / ML | LangGraph, LangChain, Groq, Gemini, XGBoost, scikit-learn, SHAP |
-| Data | Pandas, NumPy, Chroma, SQLite |
-| Backend | FastAPI, Flask |
-| Interfaces | Next.js, TypeScript, Streamlit, PySide6, Gradio |
-| Analytics | Power BI, Power Query, DAX |
-| Other | OpenCV, Music21, Git |
+| **Programming & querying** | Python, JavaScript, TypeScript, SQL |
+| **Agentic AI & LLM applications** | LangGraph, LangChain, Groq, Gemini, retrieval-augmented generation (RAG), tool-calling workflows |
+| **Machine learning & explainability** | XGBoost, scikit-learn, SHAP, Pandas, NumPy |
+| **Computer vision & media** | OpenCV, video-frame sampling, timestamped evidence processing, Music21, MIDI generation |
+| **Backend & APIs** | FastAPI, Flask, REST APIs |
+| **Frontend & application UI** | Next.js, React, Streamlit, Gradio, PySide6 |
+| **Data & storage** | SQLite, Chroma vector database, data preprocessing |
+| **Business intelligence** | Power BI, Power Query, DAX, KPI reporting, dashboard design |
+| **Developer workflow** | Git, GitHub, automated tests, Mermaid architecture documentation |
+
+**Project evidence:** AEGIS demonstrates FastAPI, OpenCV, SQLite and Next.js; AeroMind demonstrates LangGraph, LangChain, Chroma and Gradio; JARVIS demonstrates Python and PySide6; HouseAI demonstrates XGBoost and SHAP; Marketing Analytics demonstrates Power BI, Power Query and DAX; NeuroBeats demonstrates Flask and Music21.
+
+*TensorFlow appears in NeuroBeats' dependency list but is not currently used by its MIDI-generation route, so it is not presented here as an implemented project skill.*
 
 ## How I build
 
