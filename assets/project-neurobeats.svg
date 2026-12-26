@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">NeuroBeats project card</title>
+  <desc id="desc">Abstract MIDI generation waveform illustration; not a product screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151515"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#701522"/><stop offset="0.5" stop-color="#B82032"/><stop offset="1" stop-color="#D6AD60"/></linearGradient>
+  </defs>
+  <rect width="720" height="300" rx="22" fill="url(#bg)" stroke="#701522" stroke-width="2"/>
+  <path d="M452 145 L470 145 L482 92 L498 198 L514 58 L530 230 L546 112 L562 145 L580 145 L594 104 L610 184 L626 145 L664 145" fill="none" stroke="url(#red)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M452 145 H664" stroke="#701522" stroke-width="2" opacity="0.6"/>
+  <circle cx="514" cy="58" r="6" fill="#D6AD60"/>
+  <circle cx="530" cy="230" r="6" fill="#B82032"/>
+  <text x="42" y="70" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">FLASK / MUSIC / PROTOTYPE</text>
+  <text x="40" y="112" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">NEUROBEATS</text>
+  <text x="42" y="153" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="20">Programmatic MIDI generation</text>
+  <text x="42" y="202" fill="#D6AD60" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">FLASK · MUSIC21</text>
+  <text x="42" y="254" fill="#F1F1F1" font-family="Arial, Helvetica, sans-serif" font-size="14" opacity="0.62">Local note list · downloadable MIDI</text>
+</svg>
