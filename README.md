@@ -27,7 +27,7 @@ The six projects below are presented with equal emphasis. Each card links to its
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/anuraag55-git/Drone-Security-Agent"><img src="assets/project-aegis.svg" alt="AEGIS project card" width="100%"></a>
+<a href="https://aegis-frontend-8m17.onrender.com"><img src="assets/project-aegis.svg" alt="AEGIS project card" width="100%"></a>
 
 ### AEGIS — Intelligent Surveillance
 
